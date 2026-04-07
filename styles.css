@@ -158,6 +158,23 @@ main {
   margin-top: 28px;
 }
 
+.hero-visual {
+  margin: 30px 0 0;
+  padding: 14px;
+  border-radius: 28px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01)),
+    rgba(255, 255, 255, 0.02);
+}
+
+.hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
