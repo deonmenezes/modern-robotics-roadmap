@@ -1,121 +1,95 @@
 # Modern Robotics Engineer Roadmap
 
-![Roadmap visual](assets/hero-grid.svg)
+Simple version: this repo is a curated roadmap plus the best links I found for learning modern robotics in 2026.
 
-A brand-new, software-first roadmap for becoming a modern robotics engineer in 2026, built from fresh sources across robot learning, simulation, ROS 2, embodied AI, and real-world deployment.
+## Best Learning Links
 
-This repo is for builders who want more than "learn ROS and read a few papers." It is designed around the stack that is actually shaping current robotics work:
+### Stanford
 
-- ROS 2, MoveIt, Nav2, Isaac ROS
-- MuJoCo, ManiSkill, Isaac Sim, Isaac Lab
-- Imitation learning, ACT, diffusion-style policies, VLA models
-- LeRobot, SO-101, OpenVLA, pi0, NVIDIA Isaac GR00T
-- Real deployment workflows, evaluation loops, and data flywheels
+- Stanford CS223A current course page: [CS223A / ME320: Introduction to Robotics](https://cs.stanford.edu/groups/manips/teaching/cs223a/)
+- Stanford Engineering Everywhere free robotics course: [CS223A - Introduction to Robotics](https://see.stanford.edu/course/cs223a)
 
-Important note: as of **April 7, 2026**, I could verify public NVIDIA releases for **Isaac GR00T N1**, later GR00T updates, and **GR00T N1.7** announced on **March 16, 2026**. I did **not** find an official NVIDIA product called `GR00T R1`, so this roadmap maps the public GR00T line instead.
+### Harvard
 
-## Start Here
+- Harvard Robotics overview: [Harvard SEAS Robotics](https://seas.harvard.edu/robotics)
+- Harvard robotics course list: [Harvard Robotics Courses](https://seas.harvard.edu/robotics/courses)
+- Harvard AI course: [CS50's Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/ai/)
+- Harvard extension robotics course: [Robotics, Autonomous Vehicles, Drones, and Artificial Intelligence](https://coursebrowser.dce.harvard.edu/course/robotics-autonomous-vehicles-drones-and-artificial-intelligence-2/)
 
-- Read the detailed roadmap: [docs/roadmap.md](docs/roadmap.md)
-- Pick a hardware path: [docs/hardware-tracks.md](docs/hardware-tracks.md)
-- Study from curated references: [docs/sources.md](docs/sources.md)
-- Open the visual landing page: [index.html](index.html)
+### Robot Learning / Practical Build Links
 
-## The Roadmap In One View
+- Vizuara bootcamp: [Modern Robot Learning from Scratch](https://robotlearningbootcamp.vizuara.ai/)
+- LeRobot docs: [Hugging Face LeRobot](https://huggingface.co/docs/lerobot)
+- SO-101 assembly guide: [Assemble SO-101](https://huggingface.co/docs/lerobot/main/en/assemble_so101)
+- ManiSkill docs: [ManiSkill](https://maniskill.readthedocs.io/en/v3.0.0b15/)
+- Isaac Lab docs: [Isaac Lab](https://isaac-sim.github.io/IsaacLab/v2.0.0/index.html)
+- OpenVLA project: [OpenVLA](https://openvla.github.io/)
+- NVIDIA GR00T official update: [NVIDIA GR00T family update](https://nvidianews.nvidia.com/news/nvidia-expands-open-model-families-to-power-the-next-wave-of-agentic-physical-and-healthcare-ai)
 
-### Phase 1. Software foundations
+## Recommended Order
 
-Learn Python, Linux, Git, NumPy, PyTorch, Docker, and the math needed for robot perception and control. Your goal is not academic completeness. It is to become dangerous enough to ship experiments quickly.
+1. Start with Stanford `CS223A` for kinematics, dynamics, control, and robotics basics.
+2. Use Harvard `CS50 AI` if you want a cleaner AI and machine learning foundation in Python.
+3. Move to `ManiSkill`, `LeRobot`, and `SO-101` for modern hands-on robot learning.
+4. Use `Isaac Lab` and `GR00T` materials to understand where advanced embodied AI stacks are going.
 
-### Phase 2. Classical robotics that still matters
+## 90-Day Path
 
-Master frames, rigid transforms, kinematics, Jacobians, dynamics, state estimation, motion planning, and feedback control. Modern robot learning works much better when you understand the structure underneath it.
+### Month 1
 
-### Phase 3. Simulation as your multiplier
+- Python
+- Linux
+- Git
+- PyTorch basics
+- Stanford robotics lectures
 
-Build the same task in MuJoCo, ManiSkill, and Isaac Lab. Learn when you want speed, contact quality, domain randomization, photorealism, ROS bridges, or synthetic data.
+### Month 2
 
-### Phase 4. Robot learning core
+- kinematics
+- Jacobians
+- control
+- MuJoCo or ManiSkill
+- ROS 2 basics
 
-Implement behavior cloning, diffusion-style action generation, ACT-style sequence prediction, and at least one modern VLA stack. Use LeRobot as your fastest route from theory to working code.
+### Month 3
 
-### Phase 5. Real robot deployment
+- imitation learning
+- ACT
+- LeRobot
+- SO-101
+- one small manipulation project
 
-Calibrate hardware, log demos, train policies, benchmark failure modes, and learn the ugly parts: latency, camera drift, resets, cable management, and safety.
+## Budget Paths
 
-### Phase 6. Frontier embodied AI
+### Budget
 
-Track GR00T, OpenVLA, pi0, world models, synthetic data generation, humanoid stacks, and robot foundation model tooling. You do not need to chase every trend, but you do need to understand the direction of travel.
+- `SO-101`
+- `LeRobot`
+- `ManiSkill`
+- one decent NVIDIA GPU
 
-## Budget Tracks
+### Higher Budget
 
-### Budget-friendly path
+- better RGB-D camera
+- stronger desktop GPU
+- Isaac Sim / Isaac Lab workflow
+- more robust robot arm or mobile platform
 
-Best for self-learners and portfolio builders.
+### Lab / Startup Budget
 
-- Primary robot: `SO-101`
-- Core stack: `LeRobot + ManiSkill + MuJoCo + ROS 2`
-- Compute target: used or midrange NVIDIA GPU workstation
-- Outcome: imitation learning, ACT training, sim-to-real basics, one polished manipulation demo
+- industrial or research robot
+- Jetson deployment hardware
+- simulation + teleop + evaluation loop
+- safety process and benchmarking
 
-### Builder/pro path
+## Notes
 
-Best for serious independent researchers and startup prototypes.
+- I could verify public NVIDIA `GR00T N1` and later `N1.x` updates, including `N1.7` on **March 16, 2026**.
+- I did **not** find an official NVIDIA product page for `GR00T R1`.
+- The detailed docs in [docs/roadmap.md](docs/roadmap.md), [docs/hardware-tracks.md](docs/hardware-tracks.md), and [docs/sources.md](docs/sources.md) are still in the repo if you want the longer version.
 
-- Add: better RGB-D sensors, mobile base, stronger desktop GPU, Isaac Sim or Isaac Lab workflows
-- Outcome: perception + manipulation + evaluation pipeline with reproducible experiments
+## Repo Links
 
-### Extra-high-budget lab path
-
-Best for advanced labs, startup teams, and serious embodied-AI prototyping.
-
-- Add: multi-GPU workstation, Jetson edge deployment, industrial arm or mobile manipulator, synthetic data pipeline, safety review workflow
-- Outcome: full data flywheel from sim, teleop, fine-tuning, deployment, and benchmarking
-
-Details live in [docs/hardware-tracks.md](docs/hardware-tracks.md).
-
-## Recommended Project Ladder
-
-1. Build a simulation-only reaching and pick-place task in MuJoCo or ManiSkill.
-2. Recreate a simple imitation-learning baseline from demonstrations.
-3. Train an ACT-style policy on a low-cost arm such as SO-101.
-4. Add perception with language instructions or goal images.
-5. Rebuild the task in Isaac Lab or Isaac Sim to learn modern industrial tooling.
-6. Deploy on real hardware, record failures, and publish evaluation notes.
-7. Fine-tune or benchmark a VLA model such as OpenVLA, pi0, or GR00T-family tooling where accessible.
-
-## How To Use This Repo
-
-- If you are early: follow the first 90 days in [docs/roadmap.md](docs/roadmap.md).
-- If you already know ROS: skip to the simulation and robot-learning phases.
-- If you want a portfolio quickly: choose the budget track in [docs/hardware-tracks.md](docs/hardware-tracks.md) and ship one end-to-end manipulation project.
-- If you care about frontier embodied AI: use [docs/sources.md](docs/sources.md) as an active watchlist.
-
-## Source Philosophy
-
-This roadmap prefers:
-
-- official docs over secondary summaries
-- open-source toolchains over black-box demos
-- hands-on projects over passive course consumption
-- software leverage first, expensive hardware second
-
-The Vizuara robot learning curriculum that inspired your request is included as a companion thread in the source map, but this repo is a fresh roadmap rather than a copy of that course sequence.
-
-## Repo Map
-
-```text
-modern-robotics-roadmap/
-|- index.html
-|- styles.css
-|- assets/
-|  `- hero-grid.svg
-`- docs/
-   |- roadmap.md
-   |- hardware-tracks.md
-   `- sources.md
-```
-
-## License
-
-MIT
+- Detailed roadmap: [docs/roadmap.md](docs/roadmap.md)
+- Hardware tracks: [docs/hardware-tracks.md](docs/hardware-tracks.md)
+- Source notes: [docs/sources.md](docs/sources.md)
