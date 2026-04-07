@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Robotics Engineer Roadmap</title>
+    <meta
+      name="description"
+      content="A software-first 2026 roadmap for modern robotics engineering across simulation, robot learning, ROS 2, embodied AI, and hardware project tracks."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <header class="site-header">
+      <div class="brand">Modern Robotics Engineer Roadmap</div>
+      <nav>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#budgets">Budgets</a>
+        <a href="#frontier">Frontier</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Fresh-source build for 2026</div>
+        <h1>
+          Learn the stack that connects
+          <span>robotics fundamentals</span>,
+          <span>simulation</span>, and
+          <span>modern embodied AI</span>.
+        </h1>
+        <p class="lede">
+          This roadmap is optimized for software-heavy builders who want to go
+          from math and control to LeRobot, SO-101, OpenVLA, Isaac Lab, and the
+          current NVIDIA GR00T ecosystem without wasting months on outdated
+          sequences.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="docs/roadmap.md">Open Detailed Roadmap</a>
+          <a class="button secondary" href="docs/hardware-tracks.md">Choose A Hardware Track</a>
+        </div>
+        <div class="hero-note">
+          Verified note: as of April 7, 2026, the newest public NVIDIA GR00T
+          family release I found was GR00T N1.7 announced March 16, 2026.
+        </div>
+      </section>
+
+      <section class="stats">
+        <article>
+          <div class="stat-value">6</div>
+          <div class="stat-label">core phases</div>
+        </article>
+        <article>
+          <div class="stat-value">3</div>
+          <div class="stat-label">budget tracks</div>
+        </article>
+        <article>
+          <div class="stat-value">12</div>
+          <div class="stat-label">months to strong generalist</div>
+        </article>
+        <article>
+          <div class="stat-value">1</div>
+          <div class="stat-label">end-to-end robot portfolio story</div>
+        </article>
+      </section>
+
+      <section id="roadmap" class="panel">
+        <div class="section-head">
+          <div class="eyebrow">Roadmap</div>
+          <h2>What to learn, in the order that compounds</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Phase 1</h3>
+            <h4>Core software fluency</h4>
+            <p>Python, Linux, Git, PyTorch, NumPy, Docker, CUDA basics, experiment hygiene.</p>
+          </article>
+          <article class="card">
+            <h3>Phase 2</h3>
+            <h4>Classical robotics</h4>
+            <p>Frames, kinematics, Jacobians, dynamics, planning, control, estimation, safety.</p>
+          </article>
+          <article class="card">
+            <h3>Phase 3</h3>
+            <h4>Simulation systems</h4>
+            <p>MuJoCo for contact intuition, ManiSkill for speed, Isaac Lab for large-scale robot learning.</p>
+          </article>
+          <article class="card">
+            <h3>Phase 4</h3>
+            <h4>Robot learning</h4>
+            <p>Behavior cloning, ACT, diffusion-style policies, data collection, offline evaluation.</p>
+          </article>
+          <article class="card">
+            <h3>Phase 5</h3>
+            <h4>Real deployment</h4>
+            <p>SO-101 or similar low-cost arm, teleop, calibration, camera placement, latency debugging.</p>
+          </article>
+          <article class="card">
+            <h3>Phase 6</h3>
+            <h4>Embodied AI frontier</h4>
+            <p>OpenVLA, pi0, GR00T, synthetic data pipelines, world models, humanoid stacks.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="budgets" class="panel">
+        <div class="section-head">
+          <div class="eyebrow">Budget Tracks</div>
+          <h2>Start where your constraints are, not where the hype is</h2>
+        </div>
+        <div class="budget-grid">
+          <article class="budget-card budget-card-accent">
+            <div class="budget-tag">Budget-friendly</div>
+            <h3>$500 to $2,000</h3>
+            <p>
+              Best path for solo engineers. Use SO-101, LeRobot, ManiSkill,
+              MuJoCo, and a midrange NVIDIA GPU box.
+            </p>
+            <ul>
+              <li>Great for imitation learning and ACT</li>
+              <li>Enough for a strong public portfolio</li>
+              <li>Highest learning per dollar</li>
+            </ul>
+          </article>
+          <article class="budget-card">
+            <div class="budget-tag">Builder / Pro</div>
+            <h3>$3,000 to $10,000</h3>
+            <p>
+              Add better sensing, stronger compute, and a mobile or more stable
+              manipulation platform.
+            </p>
+            <ul>
+              <li>Better sim-to-real iteration speed</li>
+              <li>Suitable for startup prototype work</li>
+              <li>Supports deeper perception experiments</li>
+            </ul>
+          </article>
+          <article class="budget-card">
+            <div class="budget-tag">Extra-high-budget lab</div>
+            <h3>$25,000+</h3>
+            <p>
+              Build a real physical-AI loop with industrial hardware, edge
+              deployment, synthetic data, and safety workflows.
+            </p>
+            <ul>
+              <li>Jetson edge deployment</li>
+              <li>Industrial or mobile manipulator stack</li>
+              <li>Designed for teams, labs, and serious R&amp;D</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="frontier" class="panel">
+        <div class="section-head">
+          <div class="eyebrow">Frontier Stack</div>
+          <h2>The modern robotics technologies worth tracking now</h2>
+        </div>
+        <div class="frontier-grid">
+          <article class="frontier-card">
+            <h3>LeRobot + SO-101</h3>
+            <p>The fastest open path from demos to real robot training for builders without industrial budgets.</p>
+          </article>
+          <article class="frontier-card">
+            <h3>ManiSkill</h3>
+            <p>Fast GPU-parallelized manipulation simulation for data generation and policy iteration.</p>
+          </article>
+          <article class="frontier-card">
+            <h3>Isaac Lab / Isaac ROS</h3>
+            <p>Strong choice when you want NVIDIA-native simulation, acceleration, and deployment workflows.</p>
+          </article>
+          <article class="frontier-card">
+            <h3>OpenVLA / pi0</h3>
+            <p>Open and semi-open VLA work that matters when you want to understand current policy design.</p>
+          </article>
+          <article class="frontier-card">
+            <h3>GR00T Family</h3>
+            <p>Track public GR00T N1 through N1.7 releases as the clearest NVIDIA physical-AI storyline.</p>
+          </article>
+          <article class="frontier-card">
+            <h3>Synthetic Data + World Models</h3>
+            <p>Increasingly central for scaling robot behavior without linearly scaling human teleoperation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sources" class="panel">
+        <div class="section-head">
+          <div class="eyebrow">Source Map</div>
+          <h2>Use official docs, strong open-source projects, and a few high-signal learning companions</h2>
+        </div>
+        <div class="source-columns">
+          <div class="source-column">
+            <h3>Core systems</h3>
+            <a href="https://docs.ros.org/en/ros2_documentation/kilted/Releases.html">ROS 2</a>
+            <a href="https://moveit.picknik.ai/humble/api/html/index.html">MoveIt 2</a>
+            <a href="https://docs.nav2.org/roadmap/roadmap.html">Nav2</a>
+            <a href="https://nvidia-isaac-ros.github.io/getting_started/index.html">Isaac ROS</a>
+          </div>
+          <div class="source-column">
+            <h3>Simulation</h3>
+            <a href="https://mujoco.org/">MuJoCo</a>
+            <a href="https://maniskill.readthedocs.io/en/v3.0.0b15/">ManiSkill</a>
+            <a href="https://docs.isaacsim.omniverse.nvidia.com/4.1.0/overview.html">Isaac Sim</a>
+            <a href="https://isaac-sim.github.io/IsaacLab/v2.0.0/index.html">Isaac Lab</a>
+          </div>
+          <div class="source-column">
+            <h3>Robot learning</h3>
+            <a href="https://huggingface.co/docs/lerobot">LeRobot</a>
+            <a href="https://openvla.github.io/">OpenVLA</a>
+            <a href="https://www.physicalintelligence.company/blog/pi0?_bhlid=2acac8eec5eaf23f1241b374e9282a2975896b92">pi0</a>
+            <a href="https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Isaac-GR00T-N1--the-Worlds-First-Open-Humanoid-Robot-Foundation-Model--and-Simulation-Frameworks-to-Speed-Robot-Development/default.aspx">GR00T N1</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a class="button primary" href="docs/sources.md">Open Full Source Notes</a>
+          <a class="button ghost" href="README.md">Read README</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

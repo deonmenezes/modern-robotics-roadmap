@@ -1,0 +1,50 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0D1318"/>
+  <rect x="60" y="60" width="1480" height="780" rx="42" fill="url(#panel)" stroke="#30434E"/>
+  <g opacity="0.18">
+    <path d="M60 180H1540" stroke="#9FB4C0"/>
+    <path d="M60 300H1540" stroke="#9FB4C0"/>
+    <path d="M60 420H1540" stroke="#9FB4C0"/>
+    <path d="M60 540H1540" stroke="#9FB4C0"/>
+    <path d="M60 660H1540" stroke="#9FB4C0"/>
+    <path d="M60 780H1540" stroke="#9FB4C0"/>
+    <path d="M260 60V840" stroke="#9FB4C0"/>
+    <path d="M520 60V840" stroke="#9FB4C0"/>
+    <path d="M780 60V840" stroke="#9FB4C0"/>
+    <path d="M1040 60V840" stroke="#9FB4C0"/>
+    <path d="M1300 60V840" stroke="#9FB4C0"/>
+  </g>
+  <rect x="140" y="180" width="300" height="160" rx="28" fill="#111C23" stroke="#68D6C4" stroke-width="2"/>
+  <rect x="500" y="180" width="300" height="160" rx="28" fill="#111C23" stroke="#FFD166" stroke-width="2"/>
+  <rect x="860" y="180" width="300" height="160" rx="28" fill="#111C23" stroke="#FF7A18" stroke-width="2"/>
+  <rect x="1220" y="180" width="240" height="160" rx="28" fill="#111C23" stroke="#68D6C4" stroke-width="2"/>
+  <rect x="200" y="440" width="360" height="220" rx="34" fill="#121F27"/>
+  <rect x="620" y="440" width="360" height="220" rx="34" fill="#121F27"/>
+  <rect x="1040" y="440" width="360" height="220" rx="34" fill="#121F27"/>
+  <circle cx="380" cy="312" r="8" fill="#68D6C4"/>
+  <circle cx="740" cy="312" r="8" fill="#FFD166"/>
+  <circle cx="1100" cy="312" r="8" fill="#FF7A18"/>
+  <circle cx="1340" cy="312" r="8" fill="#68D6C4"/>
+  <path d="M380 320V440" stroke="#68D6C4" stroke-width="3"/>
+  <path d="M740 320V440" stroke="#FFD166" stroke-width="3"/>
+  <path d="M1100 320V440" stroke="#FF7A18" stroke-width="3"/>
+  <path d="M1340 320V440" stroke="#68D6C4" stroke-width="3"/>
+  <path d="M380 440H560" stroke="#68D6C4" stroke-width="3"/>
+  <path d="M740 440H980" stroke="#FFD166" stroke-width="3"/>
+  <path d="M1100 440H1400" stroke="#FF7A18" stroke-width="3"/>
+  <rect x="250" y="500" width="140" height="32" rx="16" fill="#1E2E38"/>
+  <rect x="670" y="500" width="150" height="32" rx="16" fill="#1E2E38"/>
+  <rect x="1090" y="500" width="170" height="32" rx="16" fill="#1E2E38"/>
+  <rect x="250" y="560" width="240" height="18" rx="9" fill="#233743"/>
+  <rect x="250" y="592" width="200" height="18" rx="9" fill="#233743"/>
+  <rect x="670" y="560" width="250" height="18" rx="9" fill="#233743"/>
+  <rect x="670" y="592" width="190" height="18" rx="9" fill="#233743"/>
+  <rect x="1090" y="560" width="230" height="18" rx="9" fill="#233743"/>
+  <rect x="1090" y="592" width="210" height="18" rx="9" fill="#233743"/>
+  <defs>
+    <linearGradient id="panel" x1="120" y1="120" x2="1460" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1820"/>
+      <stop offset="1" stop-color="#101A22"/>
+    </linearGradient>
+  </defs>
+</svg>
