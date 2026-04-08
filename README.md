@@ -1,6 +1,6 @@
 # Modern Robotics Lectures
 
-Selected from [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses), mainly from the `Robotics and Control` section, plus a few modern robot-learning links.
+![Modern robotics roadmap](assets/hero-grid.svg)
 
 ## Core Robotics
 
@@ -63,6 +63,6 @@ Selected from [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-v
 
 ## Notes
 
-- Main source repo used for lecture discovery: [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses)
+- [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses)
 - I verified public NVIDIA `GR00T N1` and later `N1.x` updates, including `N1.7` on **March 16, 2026**.
 - I did **not** find an official NVIDIA product page for `GR00T R1`.

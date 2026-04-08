@@ -1,117 +1,116 @@
-<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1600" height="980" fill="#0B1116"/>
-  <rect x="40" y="40" width="1520" height="900" rx="44" fill="url(#panel)" stroke="#243543"/>
-  <g opacity="0.16">
-    <path d="M40 170H1560" stroke="#82A4B7"/>
-    <path d="M40 310H1560" stroke="#82A4B7"/>
-    <path d="M40 450H1560" stroke="#82A4B7"/>
-    <path d="M40 590H1560" stroke="#82A4B7"/>
-    <path d="M40 730H1560" stroke="#82A4B7"/>
-    <path d="M40 870H1560" stroke="#82A4B7"/>
-    <path d="M293 40V940" stroke="#82A4B7"/>
-    <path d="M546 40V940" stroke="#82A4B7"/>
-    <path d="M799 40V940" stroke="#82A4B7"/>
-    <path d="M1052 40V940" stroke="#82A4B7"/>
-    <path d="M1305 40V940" stroke="#82A4B7"/>
+<svg width="1600" height="1040" viewBox="0 0 1600 1040" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1040" fill="#091015"/>
+  <rect x="40" y="40" width="1520" height="960" rx="40" fill="url(#bg)" stroke="#203240"/>
+
+  <g opacity="0.14">
+    <path d="M80 170H1520" stroke="#6E8B9D"/>
+    <path d="M80 310H1520" stroke="#6E8B9D"/>
+    <path d="M80 450H1520" stroke="#6E8B9D"/>
+    <path d="M80 590H1520" stroke="#6E8B9D"/>
+    <path d="M80 730H1520" stroke="#6E8B9D"/>
+    <path d="M80 870H1520" stroke="#6E8B9D"/>
+    <path d="M320 80V960" stroke="#6E8B9D"/>
+    <path d="M560 80V960" stroke="#6E8B9D"/>
+    <path d="M800 80V960" stroke="#6E8B9D"/>
+    <path d="M1040 80V960" stroke="#6E8B9D"/>
+    <path d="M1280 80V960" stroke="#6E8B9D"/>
   </g>
 
-  <text x="110" y="120" fill="#EAF2F5" font-size="44" font-weight="700" font-family="Arial, Helvetica, sans-serif">Modern Robotics Engineer Roadmap</text>
-  <text x="110" y="156" fill="#9AB0BE" font-size="20" font-family="Arial, Helvetica, sans-serif">Software-first path from robotics fundamentals to embodied AI systems in 2026</text>
+  <text x="110" y="125" fill="#EDF5F8" font-size="50" font-weight="700" font-family="Arial, Helvetica, sans-serif">Modern Robotics Roadmap</text>
+  <text x="110" y="165" fill="#8FA9B8" font-size="22" font-family="Arial, Helvetica, sans-serif">From math and control to robot learning, simulation, and real deployment</text>
+
+  <path d="M180 275H1420" stroke="url(#road)" stroke-width="10" stroke-linecap="round"/>
 
   <g>
-    <rect x="110" y="220" width="200" height="150" rx="26" fill="#102029" stroke="#68D6C4" stroke-width="3"/>
-    <text x="136" y="258" fill="#68D6C4" font-size="16" font-weight="700" font-family="Courier New, monospace">PHASE 1</text>
-    <text x="136" y="292" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Software</text>
-    <text x="136" y="323" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Foundations</text>
-    <text x="136" y="350" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">Python, Linux, Git,</text>
-    <text x="136" y="374" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">PyTorch, Docker</text>
-  </g>
-
-  <g>
-    <rect x="350" y="220" width="200" height="150" rx="26" fill="#102029" stroke="#75B5FF" stroke-width="3"/>
-    <text x="376" y="258" fill="#75B5FF" font-size="16" font-weight="700" font-family="Courier New, monospace">PHASE 2</text>
-    <text x="376" y="292" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Robotics</text>
-    <text x="376" y="323" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Core</text>
-    <text x="376" y="350" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">Kinematics, control,</text>
-    <text x="376" y="374" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">planning, frames</text>
+    <circle cx="210" cy="275" r="20" fill="#68D6C4"/>
+    <rect x="110" y="330" width="210" height="150" rx="28" fill="#0F1D25" stroke="#68D6C4" stroke-width="3"/>
+    <text x="136" y="366" fill="#68D6C4" font-size="16" font-weight="700" font-family="Courier New, monospace">STEP 1</text>
+    <text x="136" y="402" fill="#F2F7F8" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Math + Code</text>
+    <text x="136" y="434" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">Python, linear algebra,</text>
+    <text x="136" y="458" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">PyTorch, Linux, Git</text>
   </g>
 
   <g>
-    <rect x="590" y="220" width="200" height="150" rx="26" fill="#102029" stroke="#FFD166" stroke-width="3"/>
-    <text x="616" y="258" fill="#FFD166" font-size="16" font-weight="700" font-family="Courier New, monospace">PHASE 3</text>
-    <text x="616" y="292" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Simulation</text>
-    <text x="616" y="323" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Systems</text>
-    <text x="616" y="350" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">MuJoCo, ManiSkill,</text>
-    <text x="616" y="374" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">Isaac Sim, Isaac Lab</text>
+    <circle cx="450" cy="275" r="20" fill="#7AB2FF"/>
+    <rect x="350" y="330" width="210" height="150" rx="28" fill="#0F1D25" stroke="#7AB2FF" stroke-width="3"/>
+    <text x="376" y="366" fill="#7AB2FF" font-size="16" font-weight="700" font-family="Courier New, monospace">STEP 2</text>
+    <text x="376" y="402" fill="#F2F7F8" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Robotics Core</text>
+    <text x="376" y="434" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">Kinematics, Jacobians,</text>
+    <text x="376" y="458" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">control, planning</text>
   </g>
 
   <g>
-    <rect x="830" y="220" width="200" height="150" rx="26" fill="#102029" stroke="#FF8A2A" stroke-width="3"/>
-    <text x="856" y="258" fill="#FF8A2A" font-size="16" font-weight="700" font-family="Courier New, monospace">PHASE 4</text>
-    <text x="856" y="292" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Robot</text>
-    <text x="856" y="323" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Learning</text>
-    <text x="856" y="350" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">BC, ACT, diffusion,</text>
-    <text x="856" y="374" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">evaluation loops</text>
+    <circle cx="690" cy="275" r="20" fill="#FFD166"/>
+    <rect x="590" y="330" width="210" height="150" rx="28" fill="#0F1D25" stroke="#FFD166" stroke-width="3"/>
+    <text x="616" y="366" fill="#FFD166" font-size="16" font-weight="700" font-family="Courier New, monospace">STEP 3</text>
+    <text x="616" y="402" fill="#F2F7F8" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Simulation</text>
+    <text x="616" y="434" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">MuJoCo, ManiSkill,</text>
+    <text x="616" y="458" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">Isaac Sim, Isaac Lab</text>
   </g>
 
   <g>
-    <rect x="1070" y="220" width="200" height="150" rx="26" fill="#102029" stroke="#FF5F79" stroke-width="3"/>
-    <text x="1096" y="258" fill="#FF5F79" font-size="16" font-weight="700" font-family="Courier New, monospace">PHASE 5</text>
-    <text x="1096" y="292" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Real Robot</text>
-    <text x="1096" y="323" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Deployment</text>
-    <text x="1096" y="350" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">SO-101, cameras,</text>
-    <text x="1096" y="374" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">teleop, calibration</text>
+    <circle cx="930" cy="275" r="20" fill="#FF922B"/>
+    <rect x="830" y="330" width="210" height="150" rx="28" fill="#0F1D25" stroke="#FF922B" stroke-width="3"/>
+    <text x="856" y="366" fill="#FF922B" font-size="16" font-weight="700" font-family="Courier New, monospace">STEP 4</text>
+    <text x="856" y="402" fill="#F2F7F8" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Learning</text>
+    <text x="856" y="434" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">Imitation, ACT,</text>
+    <text x="856" y="458" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">diffusion, VLA models</text>
   </g>
 
   <g>
-    <rect x="1310" y="220" width="180" height="150" rx="26" fill="#102029" stroke="#68D6C4" stroke-width="3"/>
-    <text x="1336" y="258" fill="#68D6C4" font-size="16" font-weight="700" font-family="Courier New, monospace">PHASE 6</text>
-    <text x="1336" y="292" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Frontier</text>
-    <text x="1336" y="323" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">AI</text>
-    <text x="1336" y="350" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">OpenVLA, pi0,</text>
-    <text x="1336" y="374" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">GR00T, Thor</text>
+    <circle cx="1170" cy="275" r="20" fill="#FF5F79"/>
+    <rect x="1070" y="330" width="210" height="150" rx="28" fill="#0F1D25" stroke="#FF5F79" stroke-width="3"/>
+    <text x="1096" y="366" fill="#FF5F79" font-size="16" font-weight="700" font-family="Courier New, monospace">STEP 5</text>
+    <text x="1096" y="402" fill="#F2F7F8" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Real Robot</text>
+    <text x="1096" y="434" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">SO-101, cameras,</text>
+    <text x="1096" y="458" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">teleop, calibration</text>
   </g>
 
-  <path d="M310 295H350" stroke="#68D6C4" stroke-width="4" stroke-linecap="round"/>
-  <path d="M550 295H590" stroke="#75B5FF" stroke-width="4" stroke-linecap="round"/>
-  <path d="M790 295H830" stroke="#FFD166" stroke-width="4" stroke-linecap="round"/>
-  <path d="M1030 295H1070" stroke="#FF8A2A" stroke-width="4" stroke-linecap="round"/>
-  <path d="M1270 295H1310" stroke="#FF5F79" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="330" cy="295" r="6" fill="#68D6C4"/>
-  <circle cx="570" cy="295" r="6" fill="#75B5FF"/>
-  <circle cx="810" cy="295" r="6" fill="#FFD166"/>
-  <circle cx="1050" cy="295" r="6" fill="#FF8A2A"/>
-  <circle cx="1290" cy="295" r="6" fill="#FF5F79"/>
+  <g>
+    <circle cx="1410" cy="275" r="20" fill="#68D6C4"/>
+    <rect x="1310" y="330" width="210" height="150" rx="28" fill="#0F1D25" stroke="#68D6C4" stroke-width="3"/>
+    <text x="1336" y="366" fill="#68D6C4" font-size="16" font-weight="700" font-family="Courier New, monospace">STEP 6</text>
+    <text x="1336" y="402" fill="#F2F7F8" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Frontier</text>
+    <text x="1336" y="434" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">OpenVLA, pi0,</text>
+    <text x="1336" y="458" fill="#9AB0BE" font-size="18" font-family="Arial, Helvetica, sans-serif">GR00T, Jetson Thor</text>
+  </g>
 
-  <rect x="120" y="470" width="1360" height="190" rx="34" fill="#101A22" stroke="#243543"/>
-  <text x="160" y="522" fill="#EAF2F5" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">Core stack you should actually learn</text>
-  <text x="160" y="560" fill="#68D6C4" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Systems</text>
-  <text x="160" y="590" fill="#9AB0BE" font-size="20" font-family="Arial, Helvetica, sans-serif">ROS 2, MoveIt 2, Nav2, Isaac ROS</text>
-  <text x="510" y="560" fill="#FFD166" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Simulation</text>
-  <text x="510" y="590" fill="#9AB0BE" font-size="20" font-family="Arial, Helvetica, sans-serif">MuJoCo, ManiSkill, Isaac Sim, Isaac Lab</text>
-  <text x="960" y="560" fill="#FF8A2A" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Policies</text>
-  <text x="960" y="590" fill="#9AB0BE" font-size="20" font-family="Arial, Helvetica, sans-serif">Behavior cloning, ACT, diffusion, VLA models</text>
-  <text x="160" y="632" fill="#EAF2F5" font-size="18" font-family="Arial, Helvetica, sans-serif">Software-first recommendation: get strong in sim and data loops before buying expensive hardware.</text>
+  <rect x="110" y="560" width="1380" height="170" rx="32" fill="#0F1A22" stroke="#233746"/>
+  <text x="150" y="610" fill="#EDF5F8" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">Core stack to learn</text>
+  <text x="150" y="650" fill="#68D6C4" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Systems</text>
+  <text x="150" y="680" fill="#9AB0BE" font-size="20" font-family="Arial, Helvetica, sans-serif">ROS 2, MoveIt 2, Nav2, Isaac ROS</text>
+  <text x="520" y="650" fill="#FFD166" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Simulation</text>
+  <text x="520" y="680" fill="#9AB0BE" font-size="20" font-family="Arial, Helvetica, sans-serif">MuJoCo, ManiSkill, Isaac Sim, Isaac Lab</text>
+  <text x="980" y="650" fill="#FF922B" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">Policies</text>
+  <text x="980" y="680" fill="#9AB0BE" font-size="20" font-family="Arial, Helvetica, sans-serif">BC, ACT, diffusion policies, OpenVLA, pi0, GR00T</text>
 
-  <rect x="120" y="710" width="420" height="150" rx="30" fill="#102029" stroke="#68D6C4"/>
-  <text x="152" y="754" fill="#68D6C4" font-size="16" font-weight="700" font-family="Courier New, monospace">BUDGET TRACK</text>
-  <text x="152" y="792" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">$500 to $2,000</text>
-  <text x="152" y="822" fill="#9AB0BE" font-size="19" font-family="Arial, Helvetica, sans-serif">SO-101 + LeRobot + ManiSkill + one good GPU</text>
+  <rect x="110" y="780" width="410" height="150" rx="30" fill="#102029" stroke="#68D6C4"/>
+  <text x="142" y="824" fill="#68D6C4" font-size="16" font-weight="700" font-family="Courier New, monospace">BUDGET</text>
+  <text x="142" y="862" fill="#F2F7F8" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">$500 to $2,000</text>
+  <text x="142" y="894" fill="#9AB0BE" font-size="19" font-family="Arial, Helvetica, sans-serif">SO-101, LeRobot, ManiSkill, one solid GPU</text>
 
-  <rect x="590" y="710" width="420" height="150" rx="30" fill="#171D20" stroke="#FFD166"/>
-  <text x="622" y="754" fill="#FFD166" font-size="16" font-weight="700" font-family="Courier New, monospace">BUILDER / PRO</text>
-  <text x="622" y="792" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">$3,000 to $10,000</text>
-  <text x="622" y="822" fill="#9AB0BE" font-size="19" font-family="Arial, Helvetica, sans-serif">Better sensing, stronger compute, deeper sim-to-real</text>
+  <rect x="595" y="780" width="410" height="150" rx="30" fill="#171D20" stroke="#FFD166"/>
+  <text x="627" y="824" fill="#FFD166" font-size="16" font-weight="700" font-family="Courier New, monospace">BUILDER</text>
+  <text x="627" y="862" fill="#F2F7F8" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">$3,000 to $10,000</text>
+  <text x="627" y="894" fill="#9AB0BE" font-size="19" font-family="Arial, Helvetica, sans-serif">Better sensing, stronger compute, deeper sim-to-real</text>
 
-  <rect x="1060" y="710" width="420" height="150" rx="30" fill="#211713" stroke="#FF8A2A"/>
-  <text x="1092" y="754" fill="#FF8A2A" font-size="16" font-weight="700" font-family="Courier New, monospace">LAB TRACK</text>
-  <text x="1092" y="792" fill="#F0F5F7" font-size="28" font-weight="700" font-family="Arial, Helvetica, sans-serif">$25,000+</text>
-  <text x="1092" y="822" fill="#9AB0BE" font-size="19" font-family="Arial, Helvetica, sans-serif">Industrial hardware, Jetson deployment, safety workflows</text>
+  <rect x="1080" y="780" width="410" height="150" rx="30" fill="#211713" stroke="#FF922B"/>
+  <text x="1112" y="824" fill="#FF922B" font-size="16" font-weight="700" font-family="Courier New, monospace">LAB</text>
+  <text x="1112" y="862" fill="#F2F7F8" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif">$25,000+</text>
+  <text x="1112" y="894" fill="#9AB0BE" font-size="19" font-family="Arial, Helvetica, sans-serif">Industrial robots, Jetson deployment, safety workflows</text>
 
   <defs>
-    <linearGradient id="panel" x1="40" y1="40" x2="1560" y2="940" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0E1820"/>
-      <stop offset="1" stop-color="#101921"/>
+    <linearGradient id="bg" x1="40" y1="40" x2="1560" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1820"/>
+      <stop offset="1" stop-color="#101821"/>
+    </linearGradient>
+    <linearGradient id="road" x1="180" y1="275" x2="1420" y2="275" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#68D6C4"/>
+      <stop offset="0.2" stop-color="#7AB2FF"/>
+      <stop offset="0.4" stop-color="#FFD166"/>
+      <stop offset="0.65" stop-color="#FF922B"/>
+      <stop offset="0.82" stop-color="#FF5F79"/>
+      <stop offset="1" stop-color="#68D6C4"/>
     </linearGradient>
   </defs>
 </svg>
