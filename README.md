@@ -2,6 +2,8 @@
 
 ![Modern robotics roadmap](assets/hero-grid.svg)
 
+- [Proper Robotics Curriculum](docs/proper-robotics-curriculum.md)
+
 ## Core Robotics
 
 - [Stanford CS223A - Introduction to Robotics](https://see.stanford.edu/Course/CS223A)
